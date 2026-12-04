@@ -6,7 +6,31 @@
 //==================================================================
 // EXPORTING AND IMPORTING CODE FROM BARREL FILES
 
-import { Product, productList } from "./utils";
+// import { Product, productList } from "./utils";
+// // import answer from "./TS-module";
 
-console.log(Product);
-console.log(productList);
+// // console.log(answer);
+
+// console.log(Product);
+// console.log(productList);
+
+// import { released, courseName } from "./TS-module";
+
+// if (released) {
+//   import("./TS-module").then(() => {
+//     console.log(`Course Name is ${courseName}`);
+//   });
+// }
+
+//=======================================================
+// import * as config from "./config.json";
+//=======================================================
+
+// ambient declaration
+
+import { addition } from "ambient";
+addition(20, 23);
+
+addition(); // returns string
+
+//=======================================================
